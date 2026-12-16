@@ -15,7 +15,7 @@ I enjoy turning ideas into useful projects, experimenting with code, and buildin
 ## 👨‍💻 About Me
 
 - 🔭 I'm building **Discord bots and community-focused tools**.
-- 🎵 I work on music experiences and voice-channel utilities for Discord.
+- 🎵 I work on different projects and love building new things, especially Discord-related projects and tools.
 - 🌱 I’m always exploring new ways to write cleaner, better code.
 - 🤝 Open to learning, collaborating, and building cool things with others.
 
